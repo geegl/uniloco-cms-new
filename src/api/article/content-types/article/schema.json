@@ -36,6 +36,12 @@
       "relation": "manyToOne",
       "target": "api::author.author",
       "inversedBy": "articles"
+    },
+    "Excerpt": {
+      "type": "text"
+    },
+    "Category": {
+      "type": "string"
     }
   }
 }
